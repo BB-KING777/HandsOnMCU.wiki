@@ -9,7 +9,7 @@ Welcome to the HandsOnMCU wiki!
 
 
 # 手順
-1. 組み立てる
+1. [組み立てる](https://github.com/BB-KING777/HandsOnMCU/wiki/%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6)
 2. 書き込む
 3. 遊ぶ
 
